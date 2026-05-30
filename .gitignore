@@ -22,6 +22,9 @@ pnpm-debug.log*
 .DS_Store
 .vscode/
 .idea/
+
+# ===== Claude Code 本地个人配置（含已批准权限，不应入库）=====
+.claude/settings.local.json
 *.suo
 *.ntvs*
 *.njsproj

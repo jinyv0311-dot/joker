@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(unzip -l /Users/xiaoliudemac/Desktop/mysubagents.zip)"
-    ]
-  }
-}
